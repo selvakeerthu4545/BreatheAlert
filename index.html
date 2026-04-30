@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>BreatheAlert - LoopBlaze Labs</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:#f4f7fc;
+color:#222;
+}
+
+/* HERO */
+.hero{
+background:url('https://images.unsplash.com/photo-1581091215367-59ab6b4f1d0f?auto=format&fit=crop&w=1600&q=60') center/cover;
+color:white;
+text-align:center;
+padding:100px 20px;
+position:relative;
+}
+
+.hero::after{
+content:"";
+position:absolute;
+top:0;left:0;right:0;bottom:0;
+background:rgba(0,0,0,0.55);
+}
+
+.hero-content{
+position:relative;
+z-index:1;
+}
+
+.hero h1{
+font-size:52px;
+margin:0;
+}
+
+.hero p{
+font-size:18px;
+margin-top:10px;
+}
+
+/* CONTAINER */
+.container{
+max-width:1100px;
+margin:auto;
+padding:40px 20px;
+}
+
+/* CARDS */
+.card{
+background:white;
+padding:25px;
+margin:20px 0;
+border-radius:15px;
+box-shadow:0 6px 18px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+/* GRID */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:15px;
+}
+
+.feature{
+background:#eaf2ff;
+padding:15px;
+border-radius:10px;
+text-align:center;
+font-weight:bold;
+}
+
+/* IMAGES */
+.img-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+}
+
+.img-box{
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 4px 12px rgba(0,0,0,0.15);
+background:white;
+}
+
+.img-box img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.img-box p{
+padding:10px;
+text-align:center;
+font-size:14px;
+}
+
+/* CTA */
+.cta{
+display:inline-block;
+background:#0b3d91;
+color:white;
+padding:12px 20px;
+border-radius:8px;
+text-decoration:none;
+margin-top:10px;
+}
+
+/* FOOTER */
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="hero">
+  <div class="hero-content">
+    <h1>BreatheAlert - TN </h1>
+    <p>Network-Independent Safety System for Hazardous Work Environments</p>
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="card">
+    <h2>Problem Statement</h2>
+    <p>
+   How might an innovative solution address communication challenges in remote areas, such as hilly and forest regions with weak or no network coverage? The goal is to develop an affordable and accessible emergency communication system, considering that satellite phones are financially unfeasible for most of the population.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Real-World Scenarios</h2>
+
+    <div class="img-grid">
+      <div class="img-box">
+        <img src="https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?auto=format&fit=crop&w=800&q=60">
+        <p>Industrial safety environment</p>
+      </div>
+
+      <div class="img-box">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=60">
+        <p>Hilly, and no network coverage areas</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="card">
+    <h2>Our Solution</h2>
+    <p>
+    BreatheAlert is a wearable safety device combining gas detection and health monitoring.
+    It works fully offline using edge processing and triggers instant alerts via vibration, and LED.
+    Designed for high-risk workers in remote Tamil Nadu environments.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Key Features</h2>
+    <div class="grid">
+      <div class="feature">Heart Rate Monitor</div>
+      <div class="feature">SpO₂ Sensor</div>
+      <div class="feature">Gas Detection (MQ-135)</div>
+      <div class="feature">Offline Alerts</div>
+      <div class="feature">Vibration </div>
+      <div class="feature">LED Warning System</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Expected Impact</h2>
+    <p>
+    Improves safety in hazardous environments by detecting gas leakage, oxygen drop, and health emergencies in real-time.
+    Reduces accident response time and works even in zero-network zones.
+    Affordable and scalable for industrial and rural workers.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>LoopBlaze Labs</h2>
+    <p>
+    Founder: Keerthana<br>
+    Email: loopblazelabs@gmail.com<br>
+    Contact: 9003445459
+    </p>
+
+    <a class="cta" href="mailto:loopblazelabs@gmail.com">Request Demo</a>
+  </div>
+
+</div>
+
+<footer>
+© 2026 LoopBlaze Labs | BreatheAlert
+</footer>
+
+</body>
+</html>
